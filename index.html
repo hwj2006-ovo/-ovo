@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>胡文静 | 计算机应用技术专业 - 个人品牌</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 响应式导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- 徽标区域 -->
+            <a href="#home" class="logo-area">
+                <div class="logo-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>胡文静</h1>
+                    <p>计算机应用技术 | 大一新生</p>
+                </div>
+            </a>
+            
+            <!-- 桌面端导航菜单 -->
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active">
+                        <i class="fas fa-home"></i>首页
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">
+                        <i class="fas fa-user-graduate"></i>关于我
+                    </a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#skills" class="nav-link">
+                        <i class="fas fa-laptop-code"></i>专业技能
+                        <i class="fas fa-chevron-down dropdown-icon"></i>
+                    </a>
+                    <div class="dropdown-content">
+                        <a href="#web-dev">前端开发</a>
+                        <a href="#ui-design">UI设计</a>
+                        <a href="#database">数据库</a>
+                        <a href="#tools">开发工具</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#projects" class="nav-link">
+                        <i class="fas fa-project-diagram"></i>项目经历
+                        <i class="fas fa-chevron-down dropdown-icon"></i>
+                    </a>
+                    <div class="dropdown-content">
+                        <a href="#personal-web">个人网站开发</a>
+                        <a href="#mini-program">微信小程序</a>
+                        <a href="#ui-design-proj">UI设计作品</a>
+                        <a href="#team-proj">团队项目</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="#blog" class="nav-link">
+                        <i class="fas fa-blog"></i>技术博客
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">
+                        <i class="fas fa-envelope"></i>联系我
+                    </a>
+                </li>
+            </ul>
+            
+            <!-- 汉堡菜单按钮（移动端显示） -->
+            <button class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+        
+        <!-- 移动端导航菜单（默认隐藏） -->
+        <ul class="mobile-menu" id="mobileMenu">
+            <li class="mobile-nav-item">
+                <a href="#home" class="mobile-nav-link active">
+                    <i class="fas fa-home"></i>首页
+                </a>
+            </li>
+            <li class="mobile-nav-item">
+                <a href="#about" class="mobile-nav-link">
+                    <i class="fas fa-user-graduate"></i>关于我
+                </a>
+            </li>
+            <li class="mobile-nav-item mobile-dropdown">
+                <a href="#skills" class="mobile-nav-link">
+                    <i class="fas fa-laptop-code"></i>专业技能
+                    <i class="fas fa-chevron-down mobile-dropdown-icon"></i>
+                </a>
+                <div class="mobile-dropdown-content">
+                    <a href="#web-dev" class="mobile-dropdown-item">前端开发</a>
+                    <a href="#ui-design" class="mobile-dropdown-item">UI设计</a>
+                    <a href="#database" class="mobile-dropdown-item">数据库</a>
+                    <a href="#tools" class="mobile-dropdown-item">开发工具</a>
+                </div>
+            </li>
+            <li class="mobile-nav-item mobile-dropdown">
+                <a href="#projects" class="mobile-nav-link">
+                    <i class="fas fa-project-diagram"></i>项目经历
+                    <i class="fas fa-chevron-down mobile-dropdown-icon"></i>
+                </a>
+                <div class="mobile-dropdown-content">
+                    <a href="#personal-web" class="mobile-dropdown-item">个人网站开发</a>
+                    <a href="#mini-program" class="mobile-dropdown-item">微信小程序</a>
+                    <a href="#ui-design-proj" class="mobile-dropdown-item">UI设计作品</a>
+                    <a href="#team-proj" class="mobile-dropdown-item">团队项目</a>
+                </div>
+            </li>
+            <li class="mobile-nav-item">
+                <a href="#blog" class="mobile-nav-link">
+                    <i class="fas fa-blog"></i>技术博客
+                </a>
+            </li>
+            <li class="mobile-nav-item">
+                <a href="#contact" class="mobile-nav-link">
+                    <i class="fas fa-envelope"></i>联系我
+                </a>
+            </li>
+        </ul>
+    </nav>
+    
+    <!-- 主要内容区域 -->
+    <main class="main-content">
+        <section id="home" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Hi, 我是胡文静</h2>
+                    <h3>计算机应用技术专业大一新生</h3>
+                    <p>热爱编程与设计，专注于前端开发与用户体验，持续学习新技术，创造有价值的数字产品。</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">查看项目经历</a>
+                        <a href="#contact" class="btn btn-secondary">联系我</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="code-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <h2 class="section-title">专业技能</h2>
+                <div class="skills-grid">
+                    <div class="skill-card" id="web-dev">
+                        <div class="skill-icon">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <h3>前端开发</h3>
+                        <ul>
+                            <li>HTML5 & CSS3</li>
+                            <li>JavaScript (ES6+)</li>
+                            <li>响应式设计</li>
+                            <li>Vue.js 基础</li>
+                        </ul>
+                    </div>
+                    <div class="skill-card" id="ui-design">
+                        <div class="skill-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>UI/UX 设计</h3>
+                        <ul>
+                            <li>Figma / Adobe XD</li>
+                            <li>用户体验设计</li>
+                            <li>交互设计</li>
+                            <li>视觉设计</li>
+                        </ul>
+                    </div>
+                    <div class="skill-card" id="database">
+                        <div class="skill-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3>数据库与后端</h3>
+                        <ul>
+                            <li>MySQL 基础</li>
+                            <li>Node.js 入门</li>
+                            <li>RESTful API</li>
+                            <li>Git 版本控制</li>
+                        </ul>
+                    </div>
+                    <div class="skill-card" id="tools">
+                        <div class="skill-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>开发工具</h3>
+                        <ul>
+                            <li>VS Code / WebStorm</li>
+                            <li>Chrome DevTools</li>
+                            <li>Git & GitHub</li>
+                            <li>Postman</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <h2 class="section-title">项目经历</h2>
+                <div class="projects-grid">
+                    <div class="project-card" id="personal-web">
+                        <div class="project-image">
+                            <div class="project-icon">
+                                <i class="fas fa-laptop"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>个人品牌网站开发</h3>
+                            <p class="project-date">2025年12月 - 至今</p>
+                            <p>使用HTML5、CSS3和JavaScript开发的响应式个人网站，采用蓝白色雪山风格设计，适配移动端和桌面端。</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML/CSS</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">响应式设计</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card" id="mini-program">
+                        <div class="project-image">
+                            <div class="project-icon">
+                                <i class="fab fa-weixin"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>校园助手微信小程序</h3>
+                            <p class="project-date">2025年10月 - 2025年11月</p>
+                            <p>为大学校园生活设计的微信小程序，包含课程表、活动通知、失物招领等功能模块。</p>
+                            <div class="project-tags">
+                                <span class="tag">微信小程序</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">云开发</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card" id="ui-design-proj">
+                        <div class="project-image">
+                            <div class="project-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>在线学习平台UI设计</h3>
+                            <p class="project-date">2025年9月 - 2025年10月</p>
+                            <p>使用Figma设计的在线教育平台界面，包含用户注册、课程浏览、学习进度跟踪等模块。</p>
+                            <div class="project-tags">
+                                <span class="tag">Figma</span>
+                                <span class="tag">UI设计</span>
+                                <span class="tag">用户体验</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card" id="team-proj">
+                        <div class="project-image">
+                            <div class="project-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>团队协作 - 图书管理系统</h3>
+                            <p class="project-date">2025年8月 - 2025年9月</p>
+                            <p>与同学合作开发的图书管理系统，负责前端界面设计和用户交互逻辑实现。</p>
+                            <div class="project-tags">
+                                <span class="tag">团队协作</span>
+                                <span class="tag">Vue.js</span>
+                                <span class="tag">Node.js</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="responsive-demo">
+            <div class="container">
+                <h2 class="section-title">响应式导航栏演示</h2>
+                <p class="demo-description">本导航栏使用CSS媒体查询在<strong>768px</strong>处设置断点，实现桌面端和移动端的适配。调整浏览器窗口大小查看效果。</p>
+                
+                <div class="breakpoint-info">
+                    <div class="breakpoint-card">
+                        <h3>桌面端 (>768px)</h3>
+                        <div class="breakpoint-demo desktop-demo">
+                            <div class="demo-nav">
+                                <div class="demo-logo">胡文静</div>
+                                <div class="demo-menu">
+                                    <span>首页</span>
+                                    <span>关于我</span>
+                                    <span>专业技能</span>
+                                    <span>项目经历</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p>徽标与菜单水平排列，支持下拉菜单</p>
+                    </div>
+                    
+                    <div class="breakpoint-card">
+                        <h3>移动端 (≤768px)</h3>
+                        <div class="breakpoint-demo mobile-demo">
+                            <div class="demo-nav mobile">
+                                <div class="demo-logo">胡文静</div>
+                                <div class="demo-hamburger">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                            </div>
+                        </div>
+                        <p>显示汉堡菜单，点击展开垂直导航</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <footer class="footer">
+            <div class="container">
+                <p>© 2026 胡文静 - 计算机应用技术专业 | 个人品牌网站</p>
+                <p>响应式导航栏设计 | 蓝白色雪山风格</p>
+            </div>
+        </footer>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
